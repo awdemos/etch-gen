@@ -1,5 +1,7 @@
 # etch-gen
 
+[![Sponsor on GitHub](https://img.shields.io/badge/Sponsor-GitHub%20Sponsors-ea4aaa?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/awdemos)
+
 etch-gen is a Rust command line tool that turns a plain English description of a blockchain into a complete, standalone Rust crate built on the [Etch](https://github.com/awdemos/etch) architecture. It either asks a local or remote OpenAI-compatible large language model (LLM) endpoint for consensus parameters, or uses one of the built-in presets, and then renders the output from Handlebars templates.
 
 ## What It Does
